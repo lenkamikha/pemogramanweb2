@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan Form HTML</title>
+</head>
+<body>
+
+    <h3>Latihan Input Text</h3>
+    1. PANJANG TEXT FIELD 50 <br />
+    <input type="text" value="isi text berikut" size="50" /><br />
+    2. PANJANG ISIAN TEXT HANYA 10 KARAKTER <br />
+    <input type="text" value="isi text berikut" maxlength="10" /><br />
+    3. PANJANG ISIAN DIGABUNGKAN <br />
+    <input type="text" value="isi text berikut" size="50" maxlength="50" />
+    <hr>
+
+    <h3>Latihan Textarea</h3>
+    <textarea cols="50" rows="5">isi data anda disini</textarea>
+    <hr>
+
+    <h3>Latihan Radio & Checkbox</h3>
+    <form name="input" action="" method="get">
+        Jenis Kelamin:<br>
+        <input type="radio" name="sex" value="male"> Male<br>
+        <input type="radio" name="sex" value="female"> Female<br><br>
+        
+        Kendaraan:<br>
+        <input type="checkbox" name="vehicle" value="Bike"> I have a bike<br>
+        <input type="checkbox" name="vehicle" value="Car" checked> I have a car
+    </form>
+    <hr>
+
+    <h3>Latihan Fieldset & Password</h3>
+    <form>
+        <fieldset>
+            <legend>Personalia:</legend>
+            Name: <input type="text"><br>
+            Password: <input type="password" name="pwd"><br>
+            Email: <input type="text"><br>
+            Date of birth: <input type="text">
+        </fieldset>
+    </form>
+
+</body>
+</html>
